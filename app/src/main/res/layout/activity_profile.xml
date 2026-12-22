@@ -1,0 +1,86 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/screen_padding_horizontal"
+    android:paddingVertical="@dimen/screen_padding_vertical"
+    tools:context=".profile">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="20dp"
+        android:text="Profile"
+        android:textColor="@color/blue"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+
+    <EditText
+        android:id="@+id/etName"
+        style="@style/InputField"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:drawableStart="@drawable/icon_profile"
+        android:hint="@string/name_hint" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        style="@style/InputField"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:drawableStart="@drawable/icon_email"
+        android:hint="@string/email_hint"
+        android:inputType="textEmailAddress" />
+
+    <EditText
+        android:id="@+id/etMobile"
+        style="@style/InputField"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:drawableStart="@drawable/icon_phone_call"
+        android:hint="@string/mobile_hint"
+        android:inputType="phone" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        style="@style/InputField"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:drawableStart="@drawable/icon_key"
+        android:hint="@string/password_hint"
+        android:inputType="textPassword" />
+
+    <EditText
+        android:id="@+id/etConfirmPassword"
+        style="@style/InputField"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:drawableStart="@drawable/icon_key"
+        android:hint="@string/confirm_password_hint"
+        android:inputType="textPassword"
+        android:visibility="gone"/>
+
+    <Button
+        android:id="@+id/btnEditProfile"
+        style="@style/InputButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Edit Profile"
+        app:backgroundTint="@null" />
+
+    <Button
+        android:id="@+id/btnUpdateProfile"
+        style="@style/InputButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Update Profile"
+        app:backgroundTint="@null"
+        android:visibility="gone"/>
+
+</LinearLayout>
