@@ -24,7 +24,6 @@ public class login extends AppCompatActivity {
     TextView tvForgetPassword, tvSignUp;
     EditText edEmail, edPassword;
     Button btnlogin;
-    AppConstants C;
     SharedPreferences sp;
     SharedPreferences.Editor spEd;
     SQLiteDatabase db;
@@ -35,7 +34,6 @@ public class login extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
 
-        C = new AppConstants();
         db = openOrCreateDatabase(C._Db, MODE_PRIVATE, null);
         db.execSQL("CREATE TABLE IF NOT EXISTS " + C._Table_Users + "(" + C._Field_UserId + " INTEGER PRIMARY KEY AUTOINCREMENT," + C._Field_UserName + " VARCHAR(20)," + C._Field_UserEmail + " VARCHAR(50)," + C._Field_UserMobile + " VARCHAR(10)," + C._Field_UserPassword + " VARCHAR(20))");
         sp = getSharedPreferences(C._SharedPref_File, MODE_PRIVATE);

@@ -31,7 +31,6 @@ public class products extends AppCompatActivity {
     RecyclerView rvProducts;
     ArrayList<ProductsList> arrayList;
     SQLiteDatabase db;
-    AppConstants C;
 
 
     @Override
@@ -43,7 +42,6 @@ public class products extends AppCompatActivity {
         Intent intent = getIntent();
         String keySubCategoryId = intent.getStringExtra("keySubCategoryId");
 
-        C = new AppConstants();
         db = openOrCreateDatabase(C._Db, MODE_PRIVATE, null);
         String productTable = "CREATE TABLE IF NOT EXISTS " + C._Table_Products + "(" +
                 C._Field_ProductId + " INTEGER PRIMARY KEY AUTOINCREMENT," +

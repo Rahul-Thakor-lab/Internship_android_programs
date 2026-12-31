@@ -24,7 +24,6 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        AppConstants C=new AppConstants();
         sp = getSharedPreferences("UserData", MODE_PRIVATE);
         new Handler().postDelayed(new Runnable() {
             @Override

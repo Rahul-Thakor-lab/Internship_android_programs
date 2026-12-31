@@ -23,14 +23,12 @@ public class create_account extends AppCompatActivity {
     SharedPreferences sp;
     SharedPreferences.Editor spEd;
     SQLiteDatabase db;
-    AppConstants C;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_create_account);
 
-        C = new AppConstants();
         etName = findViewById(R.id.etName);
         etEmail = findViewById(R.id.etEmail);
         etMobile = findViewById(R.id.etMobile);

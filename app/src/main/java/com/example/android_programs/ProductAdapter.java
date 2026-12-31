@@ -51,7 +51,6 @@ public class ProductAdapter extends RecyclerView.Adapter<ProductAdapter.ViewHold
         holder.discountPrice.setText(Integer.toString(arrayList.get(position).getDiscountPrice()));
         holder.discription.setText(arrayList.get(position).getDescription());
         holder.itemView.setOnClickListener(v->{
-            AppConstants C=new AppConstants();
             SharedPreferences.Editor spEd= context.getSharedPreferences(C._SharedPref_File,Context.MODE_PRIVATE).edit();
             spEd.putInt(C._Field_ProductId,arrayList.get(position).getProductId());
             spEd.putString(C._Field_ProductName,arrayList.get(position).getName());

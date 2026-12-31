@@ -30,7 +30,6 @@ SQLiteDatabase db;
         etConfirmPassword=findViewById(R.id.etConfirmPassword);
         btnChangePass=findViewById(R.id.btnChagePass);
 
-        AppConstants C=new AppConstants();
         db=openOrCreateDatabase(C._Db,MODE_PRIVATE,null);
         db.execSQL("CREATE TABLE IF NOT EXISTS " + C._Table_Users + "(" + C._Field_UserId + " INTEGER PRIMARY KEY AUTOINCREMENT," + C._Field_UserName + " VARCHAR(20)," + C._Field_UserEmail + " VARCHAR(50)," + C._Field_UserMobile + " VARCHAR(10)," + C._Field_UserPassword + " VARCHAR(20))");
 

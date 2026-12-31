@@ -21,7 +21,6 @@ public class DashBoard extends AppCompatActivity {
     SharedPreferences sp;
     SQLiteDatabase db;
     SharedPreferences.Editor spEd;
-    AppConstants C;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -41,7 +40,6 @@ public class DashBoard extends AppCompatActivity {
             Toast.makeText(this, msg, Toast.LENGTH_SHORT).show();
         }
 
-        C = new AppConstants();
         db = openOrCreateDatabase(C._Db, MODE_PRIVATE, null);
         sp = getSharedPreferences(C._SharedPref_File, MODE_PRIVATE);
         spEd = sp.edit();

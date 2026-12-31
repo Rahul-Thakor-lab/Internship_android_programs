@@ -24,7 +24,6 @@ public class profile extends AppCompatActivity {
     SharedPreferences sp;
     SharedPreferences.Editor spEd;
     SQLiteDatabase db;
-    AppConstants C;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -40,7 +39,6 @@ public class profile extends AppCompatActivity {
         btnEditPrfile = findViewById(R.id.btnEditProfile);
         btnUpdateProfile = findViewById(R.id.btnUpdateProfile);
 
-        C = new AppConstants();
         sp = getSharedPreferences(C._SharedPref_File, MODE_PRIVATE);
         spEd = sp.edit();
         db = openOrCreateDatabase(C._Db, MODE_PRIVATE, null);

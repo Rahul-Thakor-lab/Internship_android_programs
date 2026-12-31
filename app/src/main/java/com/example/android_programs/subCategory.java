@@ -32,7 +32,6 @@ public class subCategory extends AppCompatActivity {
 
     SQLiteDatabase db;
     ArrayList<subCategoryList> arrayList;
-    AppConstants C;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -43,7 +42,6 @@ public class subCategory extends AppCompatActivity {
         Intent intent = getIntent();
         String keyCategoryId = intent.getStringExtra("keyCategoryId");
 
-        C = new AppConstants();
         db = openOrCreateDatabase(C._Db, MODE_PRIVATE, null);
         String subCategoryTable = "CREATE TABLE IF NOT EXISTS " + C._Table_SubCategory + "(" + C._Field_SubCategoryId + " INTEGER PRIMARY KEY AUTOINCREMENT," + C._Field_CategoryId + " INTEGER(3)," + C._Field_SubCategoryName + " VARCHAR(20)," + C._Field_SubCategoryImage + " VARCHAR(100))";
         db.execSQL(subCategoryTable);

@@ -18,7 +18,6 @@ import androidx.core.view.WindowInsetsCompat;
 public class ProductDetail extends AppCompatActivity {
 ImageView productImage;
 TextView productName,productDiscountPrice,productOriginalPrice,productDiscription;
-AppConstants C;
 SQLiteDatabase db;
 SharedPreferences sp;
     @Override
@@ -33,12 +32,8 @@ SharedPreferences sp;
         productOriginalPrice=findViewById(R.id.product_original_price);
         productDiscription=findViewById(R.id.product_desc);
 
-        C=new AppConstants();
         sp=getSharedPreferences(C._SharedPref_File,MODE_PRIVATE);
         int productId=sp.getInt(C._Field_ProductId,0);
-//Log.e("==Name",sp.getString(C._Field_ProductName,"xyz"));
-//        Log.e("==Image",sp.getString(C._Field_ProductImage,"xyz"));
-
         productName.setText(sp.getString(C._Field_ProductName,""));
         productImage.setImageResource(Integer.parseInt(sp.getString(C._Field_ProductImage,"0")));
         productDiscription.setText(sp.getString(C._Field_ProductDescription,""));

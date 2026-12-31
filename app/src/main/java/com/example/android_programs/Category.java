@@ -25,8 +25,6 @@ public class Category extends AppCompatActivity {
     SQLiteDatabase db;
 
     ArrayList<CategoryList> arrayList;
-    AppConstants C;
-
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -35,7 +33,6 @@ public class Category extends AppCompatActivity {
         setContentView(R.layout.activity_category);
         rv = findViewById(R.id.rv);
 
-        C = new AppConstants();
         db = openOrCreateDatabase(C._Db, MODE_PRIVATE, null);
         String categoryTable = "CREATE TABLE IF NOT EXISTS "+C._Table_Category+"("+C._Field_CategoryId+" INTEGER PRIMARY KEY AUTOINCREMENT, "+C._Field_CategoryName+" VARCHAR(20), "+C._Field_CategoryImage+" VARCHAR(100))";
         db.execSQL(categoryTable);
