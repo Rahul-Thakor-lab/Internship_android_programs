@@ -1,6 +1,7 @@
 package com.example.android_programs;
 
 import android.content.Context;
+import android.content.Intent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -13,17 +14,8 @@ import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
 
 public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.ViewHolder> {
-    String nameArray[];
-    int imageArray[], idArray[];
     Context context;
     ArrayList<CategoryList> arrayList;
-
-    //    public CategoryAdapter(Context context,int idArray[],String nameArray[],int imageArray[]){
-//        this.context=context;
-//        this.idArray=idArray;
-//        this.nameArray=nameArray;
-//        this.imageArray=imageArray;
-//    }
     public CategoryAdapter(Context context, ArrayList<CategoryList> arrayList) {
         this.context = context;
         this.arrayList = arrayList;
@@ -51,7 +43,13 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.ViewHo
     public void onBindViewHolder(@NonNull CategoryAdapter.ViewHolder holder, int position) {
         holder.imageView.setImageResource(arrayList.get(position).getImage());
         holder.textView.setText(arrayList.get(position).getName());
+        holder.itemView.setOnClickListener(v -> {
+            Intent i = new Intent(context, subCategory.class);
+            i.putExtra("keyCategoryId", ""+arrayList.get(position).getId());
+            context.startActivity(i);
+        });
     }
+
 
     @Override
     public int getItemCount() {

@@ -16,7 +16,7 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class DashBoard extends AppCompatActivity {
-    Button btnLogout, btnDelProfile,btnProfile,btnCategory,btnSubCategory;
+    Button btnLogout, btnDelProfile,btnProfile,btnCategory;
     TextView tvWelcome;
     SharedPreferences sp;
     SQLiteDatabase db;
@@ -33,7 +33,6 @@ public class DashBoard extends AppCompatActivity {
         btnDelProfile = findViewById(R.id.btnDelProfile);
         btnProfile=findViewById(R.id.btnProfile);
         btnCategory=findViewById(R.id.btnCategory);
-        btnSubCategory=findViewById(R.id.btnSubCategory);
         tvWelcome=findViewById(R.id.tvWelcome);
 
         Intent recvI = getIntent();
@@ -83,11 +82,6 @@ public class DashBoard extends AppCompatActivity {
 
         btnCategory.setOnClickListener(v->{
             Intent i = new Intent(DashBoard.this, Category.class);
-            startActivity(i);
-
-        });
-        btnSubCategory.setOnClickListener(v->{
-            Intent i = new Intent(DashBoard.this, subCategory.class);
             startActivity(i);
 
         });

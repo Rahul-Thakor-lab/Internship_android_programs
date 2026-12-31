@@ -13,13 +13,14 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
+import androidx.recyclerview.widget.StaggeredGridLayoutManager;
 
 import java.util.ArrayList;
 
 public class Category extends AppCompatActivity {
-    String nameArray[] = {"Dell", "Acer", "Lenovo", "ASUS"};
-    int imageArray[] = {R.drawable.image_dell, R.drawable.image_acer, R.drawable.images_lenovo, R.drawable.image_asus};
-    int idArray[] = {1, 2, 3, 4};
+    String nameArray[] = {"Electronics", "Books", "Clothes"};
+    int imageArray[] = {R.drawable.electronics, R.drawable.books, R.drawable.clothes};
+    int idArray[] = {1, 2, 3};
     RecyclerView rv;
     SQLiteDatabase db;
 
@@ -71,8 +72,8 @@ public class Category extends AppCompatActivity {
 //        CategoryAdapter cAdapter = new CategoryAdapter(Category.this, idArray, nameArray, imageArray);
 
         CategoryAdapter cAdapter = new CategoryAdapter(Category.this, arrayList);
-
-        rv.setLayoutManager(new LinearLayoutManager(Category.this));
+rv.setLayoutManager(new StaggeredGridLayoutManager(2,StaggeredGridLayoutManager.VERTICAL));
+//        rv.setLayoutManager(new LinearLayoutManager(Category.this));
         rv.setAdapter(cAdapter);
     }
 }

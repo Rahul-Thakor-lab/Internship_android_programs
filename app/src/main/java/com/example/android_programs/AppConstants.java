@@ -31,4 +31,12 @@ public class AppConstants {
     final String _Field_SubCategoryName="SUBCATEGORY_NAME";
     final String _Field_SubCategoryImage="SUBCATEGORY_IMAGE";
 
+//    Products Table
+    final String _Table_Products="PRODUCTS";
+    final String _Field_ProductId="PRODUCT_ID";
+    final String _Field_ProductName="PRODUCT_NAME";
+    final String _Field_ProductImage="PRODUCT_IMAGE";
+    final String _Field_ProductDescription="PRODUCT_DESCRIPTION";
+    final String _Field_ProductOrignalPrice="PRODUCT_ORIGNAL_PRICE";
+    final String _Field_ProductDiscountPrice="PRODUCT_DISCOUNT_PRICE";
 }
