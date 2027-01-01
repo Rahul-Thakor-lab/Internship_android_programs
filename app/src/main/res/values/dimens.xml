@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Screen spacing -->
-    <dimen name="screen_padding_horizontal">24dp</dimen>
-    <dimen name="screen_padding_vertical">32dp</dimen>
+    <dimen name="screen_padding_horizontal">16dp</dimen>
 
     <!-- Input dimensions -->
     <dimen name="input_height">56dp</dimen>

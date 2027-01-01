@@ -7,6 +7,7 @@ import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
 import android.util.Log;
 import android.util.Patterns;
+import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
@@ -33,6 +34,8 @@ public class login extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
+        View root = findViewById(R.id.main);
+        SystemBarUtils.applySystemBarInsets(root);
 
         db = openOrCreateDatabase(C._Db, MODE_PRIVATE, null);
         db.execSQL("CREATE TABLE IF NOT EXISTS " + C._Table_Users + "(" + C._Field_UserId + " INTEGER PRIMARY KEY AUTOINCREMENT," + C._Field_UserName + " VARCHAR(20)," + C._Field_UserEmail + " VARCHAR(50)," + C._Field_UserMobile + " VARCHAR(10)," + C._Field_UserPassword + " VARCHAR(20))");

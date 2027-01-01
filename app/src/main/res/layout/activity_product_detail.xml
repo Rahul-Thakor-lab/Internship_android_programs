@@ -4,8 +4,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:layout_marginHorizontal="15dp"
-    android:fitsSystemWindows="true"
+    android:paddingHorizontal="@dimen/screen_padding_horizontal"
     tools:context=".ProductDetail">
 
     <ScrollView

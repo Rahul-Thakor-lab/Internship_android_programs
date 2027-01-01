@@ -6,6 +6,7 @@ import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
 import android.util.Log;
+import android.view.View;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -38,6 +39,9 @@ public class products extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_products);
+        View root = findViewById(R.id.main);
+        SystemBarUtils.applySystemBarInsets(root);
+
         rvProducts = findViewById(R.id.rvProducts);
         Intent intent = getIntent();
         String keySubCategoryId = intent.getStringExtra("keySubCategoryId");

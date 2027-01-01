@@ -30,6 +30,8 @@ public class profile extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_profile);
+        View root = findViewById(R.id.main);
+        SystemBarUtils.applySystemBarInsets(root);
 
         etName = findViewById(R.id.etName);
         etEmail = findViewById(R.id.etEmail);

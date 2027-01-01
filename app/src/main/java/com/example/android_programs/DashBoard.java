@@ -5,6 +5,7 @@ import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -27,6 +28,8 @@ public class DashBoard extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_dash_board);
+        View root = findViewById(R.id.main);
+        SystemBarUtils.applySystemBarInsets(root);
 
         btnLogout = findViewById(R.id.btnLogout);
         btnDelProfile = findViewById(R.id.btnDelProfile);

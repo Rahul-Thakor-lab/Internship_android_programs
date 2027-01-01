@@ -6,6 +6,7 @@ import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
 import android.util.Log;
+import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
 
@@ -25,6 +26,8 @@ SharedPreferences sp;
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_product_detail);
+        View root = findViewById(R.id.main);
+        SystemBarUtils.applySystemBarInsets(root);
 
         productImage = findViewById(R.id.img_product);
         productName = findViewById(R.id.product_name);
